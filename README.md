@@ -1,103 +1,97 @@
-TungTV - Android TV Video Streamer
+<p align="center">
+  <img src="https://i.imgur.com/gK37gXj.png" alt="TungTV Banner" width="700"/>
+</p>
 
-<div align="center">
+<h1 align="center">TungTV - Android TV Video Streamer</h1>
 
-https://img.shields.io/badge/Android-Android%20TV-green?logo=android https://img.shields.io/badge/min%20SDK-21%2B-brightgreen https://img.shields.io/badge/license-MIT-blue https://img.shields.io/badge/GitHub-Open%20Source-success
+<p align="center">
+  <strong>Stream your video library directly to your Android TV over your local WiFi network. No internet, no hassle.</strong>
+</p>
 
-Seamless Video Streaming from Mobile to Television
+<p align="center">
+    <a href="https://github.com/jetbabareal/TungTV/releases/latest">
+      <img src="https://img.shields.io/github/v/release/jetbabareal/TungTV?label=Latest%20Version&style=for-the-badge" alt="Latest Version">
+    </a>
+    <a href="https://opensource.org/licenses/MIT">
+      <img src="https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge" alt="License: MIT">
+    </a>
+    <img src="https://img.shields.io/badge/API-21%2B-brightgreen.svg?style=for-the-badge" alt="API 21+">
+</p>
 
-</div>
-
-📱 Overview
-
-TungTV is a high-performance Android TV application that enables wireless video streaming from your mobile device to your television. Utilizing WiFi Direct technology, it provides smooth, low-latency video playback without the need for external hardware or internet connection.
-
-✨ Key Features
-
-· 📺 Smart TV Integration: Optimized for Android TV with Leanback UI
-· ⚡ Instant Streaming: Direct WiFi connection for minimal latency
-· 🎭 Universal Format Support: Plays most video formats seamlessly
-· 🔒 Local Network Only: No internet required - completely offline operation
-· 📱 Easy File Selection: Intuitive interface for browsing and selecting videos
-· 🌐 Auto-Discovery: Automatically detects compatible devices on network
-
-🛠 Technical Specifications
-
-· Platform: Android TV (Minimum SDK 21)
-· Architecture: Client-Server model
-· Streaming Protocol: HTTP Live Streaming (HLS)
-· Video Codecs: H.264, H.265, VP9, MPEG-4
-· Audio Codecs: AAC, MP3, AC-3
-· Network: WiFi Direct/WiFi LAN
-
-🚀 How It Works
-
-1. Select Video: Choose any video file from your device storage
-2. Auto-Connect: App automatically discovers your Android TV
-3. Stream: Video streams instantly to your television
-4. Control: Use your phone as a remote control during playback
-
-📥 Installation
-
-For End Users:
-
-Download the latest APK from Releases and install on your Android TV.
-
-For Developers:
-
-```bash
-git clone https://github.com/jetbabareal/TungTV.git
-cd TungTV
-# Open in Android Studio and build
-```
-
-🏗 Architecture
-
-```
-Mobile Device (Server) → WiFi Network → Android TV (Client)
-```
-
-· Server Component: Handles video encoding and streaming
-· Client Component: Receives and decodes video stream
-· Network Layer: Manages device discovery and connection
-
-🔧 Requirements
-
-· Android TV device (Android 5.0+)
-· WiFi network (both devices on same network)
-· Video files stored on mobile device
-
-📊 Performance
-
-· Latency: <200ms
-· Resolution Support: Up to 4K UHD
-· Bitrate: Adaptive up to 20Mbps
-· Buffer Time: <2 seconds
-
-🤝 Contributing
-
-We welcome contributions! Please feel free to submit pull requests, report bugs, or suggest new features.
-
-📄 License
-
-This project is licensed under the MIT License - see the LICENSE file for details.
-
-🆘 Support
-
-Having issues?
-
-1. Check that both devices are on the same WiFi network
-2. Ensure your Android TV supports the video format
-3. Verify storage permissions are granted
-
-Create an issue on GitHub for technical support.
+<p align="center">
+  <a href="#-key-features">Features</a> •
+  <a href="#-getting-started">Installation</a> •
+  <a href="#-how-it-works">How It Works</a> •
+  <a href="#-technical-details">Technical Details</a> •
+  <a href="#-license">License</a>
+</p>
 
 ---
 
-<div align="center">
+## 📥 Download
 
-Experience big-screen entertainment without cables or complexity
+Click the button below to download the latest APK file directly.
 
-[⭐ Star this repo] | [📱 Download APK] | [🐛 Report Issues]
+<p align="center">
+  <a href="https://github.com/jetbabareal/TungTV/releases/download/v1.0/TungTV.1.0.apk">
+    <img src="https://img.shields.io/badge/Download-TungTV_v1.0.apk-blue?style=for-the-badge&logo=android" alt="Download APK">
+  </a>
+</p>
 
-</div>
+---
+
+## ✨ Key Features
+
+TungTV is designed to be a simple, powerful, and private way to enjoy your media on the big screen.
+
+-   **📺 Native Android TV App**: A user interface built from the ground up for easy navigation with a D-Pad remote (Minimum SDK 21).
+-   **📡 Stream Over WiFi**: Play video files from any device on your local network without needing to transfer them first.
+-   **🌐 No Internet Required**: Operates entirely on your local network. Your media and your viewing habits stay private.
+-   **🎬 Wide Format Support**: Natively supports a variety of popular video containers like `.mp4`, `.mkv`, and `.avi`.
+-   **🔎 Automatic Discovery**: Automatically scans and discovers available media servers or stream sources on your network.
+-   **🛋️ User-Friendly Interface**: A clean, intuitive layout that makes browsing and playing your content effortless.
+
+## 🚀 Getting Started
+
+Follow these simple steps to install TungTV on your Android TV or set-top box.
+
+1.  **Download the APK**
+    -   Download the `TungTV.1.0.apk` file from the [download button](#-download) above or the official [Releases page](https://github.com/jetbabareal/TungTV/releases).
+
+2.  **Transfer the APK to Your TV**
+    -   The easiest way is to use a USB flash drive. Alternatively, you can use an app like "Send files to TV" to transfer it wirelessly.
+
+3.  **Enable Unknown Sources**
+    -   On your Android TV, go to `Settings > Security & Restrictions`.
+    -   Find the "Unknown sources" option and enable it. This allows you to install apps from outside the Google Play Store.
+
+4.  **Install the Application**
+    -   Open a file manager app on your Android TV (like "File Commander" or "X-plore").
+    -   Navigate to where you saved the `.apk` file and select it to begin the installation.
+    -   Once installed, you'll find TungTV in your app drawer!
+
+## ⚙️ How It Works
+
+TungTV operates on a robust client-server architecture. The Android TV application acts as the **client**. It discovers video streams made available by a **server** on your local network.
+
+It utilizes the **HTTP Live Streaming (HLS)** protocol, which breaks the video into small chunks. This ensures a smooth, adaptive, and buffer-free playback experience, even over a wireless connection.
+
+## 🛠️ Technical Details
+
+Here's a look under the hood at the technologies that power TungTV.
+
+| Component            | Details                               |
+| -------------------- | ------------------------------------- |
+| **Architecture**     | Client-Server                         |
+| **Streaming Protocol**| HTTP Live Streaming (HLS)             |
+| **Supported Video**  | H.264 (AVC), H.265 (HEVC), VP9, MPEG-4  |
+| **Supported Audio**  | AAC, MP3, AC-3 (Dolby Digital)        |
+
+## 📄 License
+
+This project is licensed under the MIT License. See the [LICENSE.md](LICENSE.md) file for details.
+
+---
+<p align="center">
+  <small>Made with ❤️ for a better media experience.</small>
+</p>
