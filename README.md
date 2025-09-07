@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://i.imgur.com/gK37gXj.png" alt="TungTV Banner" width="700"/>
+  <img src="https://raw.githubusercontent.com/jetbabareal/TungTV/refs/heads/main/app/src/main/res/drawable/ic_launcher.png" alt="TungTV Banner" width="700"/>
 </p>
 
 <h1 align="center">TungTV - Android TV Video Streamer</h1>
